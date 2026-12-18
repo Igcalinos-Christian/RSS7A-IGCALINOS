@@ -136,7 +136,7 @@ header {
 
 /* Sections */
 section {
-    padding: 84px 0;
+    padding: 44px 0;
 }
 
 .section-title {
@@ -481,3 +481,38 @@ footer {
     display: flex;
     }
 }
+
+/* Core Stack Loading-Bar Spans */
+    #corestack .skills-wrap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    #corestack .skill-pill {
+      --bar-fill: #4f46e5;
+      --bar-track: var(--bg);
+      border-radius: 10px;
+      padding: 8px 12px;
+      color: var(--text);
+      background-color: var(--bar-track);
+      background-image: linear-gradient(var(--bar-fill), var(--bar-fill));
+      background-repeat: no-repeat;
+      background-size: var(--level, 20%) 100%;
+      border: 1px solid var(--border);
+      animation: fillBar 0.9s ease-out;
+    }
+
+    [data-theme="light"] #corestack .skill-pill {
+      --bar-fill: #818cf8;
+      --bar-track: #e2e8f0;
+    }
+
+    @keyframes fillBar {
+      from {
+        background-size: 0% 100%;
+      }
+      to {
+        background-size: var(--level, 20%) 100%;
+      }
+    }
