@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Rivera — Product Designer &amp; Developer</title>
+    <meta name="description" content="Personal portfolio of Alex Rivera, showcasing selected projects, skills, and experience." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">chris<span>.</span>dev</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+          ☀️
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Toggle navigation menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (MUST be outside <main class="container"> to span full width) -->
+  <section class="hero">
+    <div class="container">
+      <div class="status-badge">
+        <span class="status-dot"></span>
+        Open to freelance &amp; full-time roles
+      </div>
+      <h1>Building fast, thoughtful web apps &amp; clean digital experiences.</h1>
+      <p>
+        Hi, I’m <strong>Christian</strong> — novice fullstack developer. My current goal is to obtain meaningful on-site experiece to improve my problems
+        and expand my knowledgebase in real-world challenges. If you have any said real-world challenges you want to hurl at me, by all means, let me have 'em.
+      </p>
+      <div class="btn-group">
+        <a href="#projects" class="btn btn-primary">View My Work →</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- About & Skills -->
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">A quick snapshot of who I am and the tools I use to ship software.</p>
+
+      <div class="about-grid">
+        <div class="card">
+          <p style="margin-bottom: 14px;">
+            I enjoy experiencing the process first to understand the "why"s that created the situation.
+            I firmly believe in involving stakeholders in problem-solving, as that ensures the solution
+            fits their needs and meets their expectations.
+        </p>
+          <p style="color: var(--muted);">
+            Outside of developing small platforms, you may find me somewhere in the mountain backroads
+            & trails enjoying the scenery on a dual-sport bike.
+        </p>
+        </div>
+
+        <div class="card">
+          <h3 style="font-size: 1.05rem;">Core Stack</h3>
+          <div class="skills-wrap">
+            <span class="skill-pill">HTML / CSS</span>
+            <span class="skill-pill">PHP</span>
+            <span class="skill-pill">JAVA</span>
+            <span class="skill-pill">React / Next.js</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">Git &amp; Vercel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">A few projects I’ve designed, built, and shipped recently.</p>
+
+      <div class="projects-grid">
+        <article class="card project-card">
+          <div>
+            <div class="project-tag">SaaS Dashboard</div>
+            <h3>Project Watch</h3>
+            <p>A public and administrative system for infrastructure issue-reporting and monitoring.</p>
+            <div class="tech-row">
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">Leaflet</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://projectwatch.ics-dev.io/index.php" target="_blank" rel="noopener noreferrer">Website ↗</a>
+            <a href="" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+          </div>
+        </article>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2 class="section-title">Experience</h2>
+      <p class="section-subtitle">Who I’ve worked and grown with as a builder.</p>
+
+      <div class="timeline">
+        <div class="card exp-item">
+          <div>
+            <div class="exp-role">Charl A. Cabugao</div>
+            <div class="exp-company">Data Analyst</div>
+            <p style="color: var(--muted); font-size: 0.92rem;">
+             Co-developer of Projet Watch and data analyst.
+          </div>
+          <div class="exp-date">2024 — Present</div>
+        </div>
+
+        <div class="card exp-item">
+          <div>
+            <div class="exp-role">John Reymer A. Busano</div>
+            <div class="exp-company">Social Manager</div>
+            <p style="color: var(--muted); font-size: 0.92rem;">
+            Handled data-gathering, social networking, and communication between our team and our client.
+            </p>
+          </div>
+          <div class="exp-date">2022 — Present</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="card contact-box">
+        <h2>Let’s work together</h2>
+        <p>Have a project in mind, a role to discuss, or just want to say hello? My inbox is always open.</p>
+        <div class="contact-actions">
+          <a href="mailto:igcalchristian@gmail.com" class="btn btn-primary">Send an Email</a>
+          <button class="btn btn-secondary" id="copyEmailBtn" data-email="igcalchristian@gmail.com">
+            Copy Email Address
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Chris Dev. Built &amp; deployed on Vercel.</div>
+      <div class="social-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="script.js"></script>
+</html>
